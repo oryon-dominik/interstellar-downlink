@@ -3,6 +3,9 @@
 One handler draws it, so a development server, a worker, a command-line tool and another program
 whose level :mod:`downlink.pipe` reads look alike side by side. There is no path column: the files
 carry the module, and a narrow pane needs the width for the message.
+
+The line goes to stderr, as every log does: stdout carries what a program answers, and another
+program that reads that answer must not find a log line in it.
 """
 
 import datetime
@@ -36,7 +39,7 @@ class ConsoleHandler(RichHandler):
         **options,
     ) -> None:
         if console is None:
-            console = Console(theme=THEME)
+            console = Console(theme=THEME, stderr=True)
         else:
             console.push_theme(THEME)
 

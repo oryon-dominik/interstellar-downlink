@@ -70,3 +70,7 @@ def test_a_running_task_s_line_stands_under_its_name():
 
 def test_a_line_outside_any_run_stands_alone():
     assert "│" not in _rendered(downlink.ConsoleHandler(zone=berlin, console=_plain()))
+
+
+def test_a_line_goes_to_stderr_so_stdout_carries_only_the_programs_output():
+    assert downlink.ConsoleHandler().console.stderr
