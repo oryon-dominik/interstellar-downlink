@@ -2,6 +2,19 @@
 
 ---
 
+## [2026.12.0](https://github.com/oryon-dominik/interstellar-downlink/compare/2026.11.4..2026.12.0) - 2026-12-03
+
+### Console
+
+#### Bug Fixes
+
+- **(console)** [**breaking**] the console line goes to stderr — a log line in stdout broke scripts reading the answer - ([f8bdc6a](https://github.com/oryon-dominik/interstellar-downlink/commit/f8bdc6a4eb2c4a05bde931cf18ee1d754fa5bdb0))
+
+
+
+
+---
+
 ## [2026.11.4](https://github.com/oryon-dominik/interstellar-downlink/compare/2026.11.3..2026.11.4) - 2026-11-24
 
 ### Files
